@@ -3,7 +3,7 @@
 
 package:
   name: r-shinyjs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: shinyjs_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 8f0b12f7434275d014599470f0dbf0ebd7fb65e8bd3c0ba75d0e207bd3051eff
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
